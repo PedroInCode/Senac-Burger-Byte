@@ -1,8 +1,8 @@
 namespace forms_BurgerByte
 {
-    public partial class Form1 : Form
+    public partial class frmBurgerByte : Form
     {
-        public Form1()
+        public frmBurgerByte()
         {
             InitializeComponent();
         }

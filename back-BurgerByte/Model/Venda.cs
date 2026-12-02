@@ -11,5 +11,6 @@ public class Venda
     public DateTime DataHora { get => _dataHora; set => _dataHora = value; }
     public List<ItemVenda> Itens { get => _itens; set => _itens = value; }
 
+    //Metodo .Sum() usado para calcular o subtotal de cada item da lista _itens.
     public decimal vTotal => Itens.Sum(item => item.Subtotal);
 }
