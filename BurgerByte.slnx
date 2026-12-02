@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="back-BurgerByte/back-BurgerByte.csproj" />
+  <Project Path="forms-BurgerByte/forms-BurgerByte.csproj" />
+</Solution>
