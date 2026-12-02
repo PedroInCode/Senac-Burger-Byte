@@ -1,4 +1,6 @@
-﻿using System;
+﻿using back_BurgerByte.Model;
+using back_BurgerByte.Repository;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,13 +10,47 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace forms_BurgerByte.Parts
+namespace forms_BurgerByte.Parts;
+
+public partial class ctr_ProdutoCard : UserControl
 {
-    public partial class ctr_ProdutoCard : UserControl
+    private Produto _produtoAtual;
+    public Produto ProdutoAtual
     {
-        public ctr_ProdutoCard()
+        get => _produtoAtual;
+        set
         {
-            InitializeComponent();
+            _produtoAtual = value;
+            AtualizarAparenciaCard();
         }
     }
+
+    private Color CategoriaLanches = Color.FromArgb(255, 241, 208);
+    private Color CategoriaAcompanhamentos = Color.FromArgb(221, 243, 228);
+    private Color CategoriaBebidas = Color.FromArgb(214, 231, 251);
+    private Color CategoriaSobremesas = Color.FromArgb(243, 221, 240);
+
+    public ctr_ProdutoCard()
+    {
+        InitializeComponent();
+    }
+
+    private void AtualizarAparenciaCard()
+    {
+        if (ProdutoAtual == null) return;
+
+        this.lblNome.Text = ProdutoAtual.Nome;
+        this.lblDescricao.Text = ProdutoAtual.Descricao;
+        this.lblPreco.Text = ProdutoAtual.Preco.ToString("C2");
+
+        this.picProduto.BackColor = ProdutoAtual.Categoria switch
+        {
+            "Lanches" => CategoriaLanches,
+            "Acompanhamentos" => CategoriaAcompanhamentos,
+            "Bebidas" => CategoriaBebidas,
+            "Sobremesas" => CategoriaSobremesas,
+            _ => this.picProduto.BackColor
+        };
+    }
+
 }

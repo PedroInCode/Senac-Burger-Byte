@@ -44,13 +44,13 @@
             lblSubtitulo = new Label();
             lblTitulo = new Label();
             pnl_Direita = new Panel();
-            lblPedidoTitulo = new Label();
-            lblQtdItens = new Label();
-            flowLayoutPanel1 = new FlowLayoutPanel();
-            panel1 = new Panel();
-            lblTotalTexto = new Label();
-            lblTotal = new Label();
             btnConfirmar = new back_BurgerByte.Controls.BotaoArredondado();
+            lblTotal = new Label();
+            lblTotalTexto = new Label();
+            panel1 = new Panel();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            lblQtdItens = new Label();
+            lblPedidoTitulo = new Label();
             pnl_Topo.SuspendLayout();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
@@ -282,73 +282,6 @@
             pnl_Direita.Size = new Size(334, 503);
             pnl_Direita.TabIndex = 1;
             // 
-            // lblPedidoTitulo
-            // 
-            lblPedidoTitulo.AutoSize = true;
-            lblPedidoTitulo.Font = new Font("Segoe UI", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPedidoTitulo.ForeColor = Color.FromArgb(26, 34, 56);
-            lblPedidoTitulo.Location = new Point(20, 16);
-            lblPedidoTitulo.Name = "lblPedidoTitulo";
-            lblPedidoTitulo.Size = new Size(101, 23);
-            lblPedidoTitulo.TabIndex = 0;
-            lblPedidoTitulo.Text = "Seu pedido";
-            // 
-            // lblQtdItens
-            // 
-            lblQtdItens.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            lblQtdItens.BackColor = Color.FromArgb(243, 244, 248);
-            lblQtdItens.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblQtdItens.ForeColor = Color.Black;
-            lblQtdItens.Location = new Point(244, 18);
-            lblQtdItens.Name = "lblQtdItens";
-            lblQtdItens.Size = new Size(70, 22);
-            lblQtdItens.TabIndex = 1;
-            lblQtdItens.Text = "0 Itens";
-            lblQtdItens.TextAlign = ContentAlignment.MiddleCenter;
-            // 
-            // flowLayoutPanel1
-            // 
-            flowLayoutPanel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel1.Location = new Point(20, 56);
-            flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(294, 265);
-            flowLayoutPanel1.TabIndex = 2;
-            flowLayoutPanel1.WrapContents = false;
-            // 
-            // panel1
-            // 
-            panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            panel1.BackColor = Color.FromArgb(227, 229, 236);
-            panel1.Location = new Point(20, 333);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(294, 1);
-            panel1.TabIndex = 3;
-            // 
-            // lblTotalTexto
-            // 
-            lblTotalTexto.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
-            lblTotalTexto.AutoSize = true;
-            lblTotalTexto.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotalTexto.ForeColor = Color.FromArgb(26, 34, 56);
-            lblTotalTexto.Location = new Point(20, 352);
-            lblTotalTexto.Name = "lblTotalTexto";
-            lblTotalTexto.Size = new Size(90, 15);
-            lblTotalTexto.TabIndex = 4;
-            lblTotalTexto.Text = "Total do Pedido";
-            // 
-            // lblTotal
-            // 
-            lblTotal.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
-            lblTotal.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTotal.Location = new Point(164, 344);
-            lblTotal.Name = "lblTotal";
-            lblTotal.Size = new Size(150, 30);
-            lblTotal.TabIndex = 5;
-            lblTotal.Text = "R$ 0,00";
-            lblTotal.TextAlign = ContentAlignment.MiddleRight;
-            // 
             // btnConfirmar
             // 
             btnConfirmar.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -367,6 +300,73 @@
             btnConfirmar.Text = "Confirmar pedido";
             btnConfirmar.UseVisualStyleBackColor = false;
             // 
+            // lblTotal
+            // 
+            lblTotal.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            lblTotal.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotal.Location = new Point(164, 344);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(150, 30);
+            lblTotal.TabIndex = 5;
+            lblTotal.Text = "R$ 0,00";
+            lblTotal.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // lblTotalTexto
+            // 
+            lblTotalTexto.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            lblTotalTexto.AutoSize = true;
+            lblTotalTexto.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotalTexto.ForeColor = Color.FromArgb(26, 34, 56);
+            lblTotalTexto.Location = new Point(20, 352);
+            lblTotalTexto.Name = "lblTotalTexto";
+            lblTotalTexto.Size = new Size(90, 15);
+            lblTotalTexto.TabIndex = 4;
+            lblTotalTexto.Text = "Total do Pedido";
+            // 
+            // panel1
+            // 
+            panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            panel1.BackColor = Color.FromArgb(227, 229, 236);
+            panel1.Location = new Point(20, 333);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(294, 1);
+            panel1.TabIndex = 3;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            flowLayoutPanel1.AutoScroll = true;
+            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel1.Location = new Point(20, 56);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(294, 265);
+            flowLayoutPanel1.TabIndex = 2;
+            flowLayoutPanel1.WrapContents = false;
+            // 
+            // lblQtdItens
+            // 
+            lblQtdItens.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblQtdItens.BackColor = Color.FromArgb(243, 244, 248);
+            lblQtdItens.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblQtdItens.ForeColor = Color.Black;
+            lblQtdItens.Location = new Point(244, 18);
+            lblQtdItens.Name = "lblQtdItens";
+            lblQtdItens.Size = new Size(70, 22);
+            lblQtdItens.TabIndex = 1;
+            lblQtdItens.Text = "0 Itens";
+            lblQtdItens.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // lblPedidoTitulo
+            // 
+            lblPedidoTitulo.AutoSize = true;
+            lblPedidoTitulo.Font = new Font("Segoe UI", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPedidoTitulo.ForeColor = Color.FromArgb(26, 34, 56);
+            lblPedidoTitulo.Location = new Point(20, 16);
+            lblPedidoTitulo.Name = "lblPedidoTitulo";
+            lblPedidoTitulo.Size = new Size(101, 23);
+            lblPedidoTitulo.TabIndex = 0;
+            lblPedidoTitulo.Text = "Seu pedido";
+            // 
             // frmBurgerByte
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -376,6 +376,7 @@
             Controls.Add(pnl_Topo);
             Name = "frmBurgerByte";
             Text = "frmBurgerByte";
+            Load += this.frmBurgerByte_Load;
             pnl_Topo.ResumeLayout(false);
             pnl_Topo.PerformLayout();
             tlpPainelGeral.ResumeLayout(false);

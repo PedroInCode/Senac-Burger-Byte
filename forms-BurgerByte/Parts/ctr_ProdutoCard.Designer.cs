@@ -28,25 +28,25 @@
         /// </summary>
         private void InitializeComponent()
         {
-            pictureBox1 = new PictureBox();
+            picProduto = new PictureBox();
             lblNome = new Label();
             lblDescricao = new Label();
             lblPreco = new Label();
             nudQuantidade = new NumericUpDown();
             botaoArredondado1 = new back_BurgerByte.Controls.BotaoArredondado();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)picProduto).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudQuantidade).BeginInit();
             SuspendLayout();
             // 
-            // pictureBox1
+            // picProduto
             // 
-            pictureBox1.BackColor = Color.FromArgb(241, 239, 232);
-            pictureBox1.Location = new Point(0, 0);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(210, 100);
-            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
-            pictureBox1.TabIndex = 0;
-            pictureBox1.TabStop = false;
+            picProduto.BackColor = Color.FromArgb(241, 239, 232);
+            picProduto.Location = new Point(0, 0);
+            picProduto.Name = "picProduto";
+            picProduto.Size = new Size(210, 100);
+            picProduto.SizeMode = PictureBoxSizeMode.Zoom;
+            picProduto.TabIndex = 0;
+            picProduto.TabStop = false;
             // 
             // lblNome
             // 
@@ -118,18 +118,18 @@
             Controls.Add(lblPreco);
             Controls.Add(lblDescricao);
             Controls.Add(lblNome);
-            Controls.Add(pictureBox1);
+            Controls.Add(picProduto);
             Margin = new Padding(4);
             Name = "ctr_ProdutoCard";
             Size = new Size(210, 245);
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)picProduto).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudQuantidade).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
-        private PictureBox pictureBox1;
+        private PictureBox picProduto;
         private Label lblNome;
         private Label lblDescricao;
         private Label lblPreco;
