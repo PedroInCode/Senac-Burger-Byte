@@ -35,6 +35,9 @@ public partial class ctr_ProdutoCard : UserControl
         InitializeComponent();
     }
 
+    /// <summary>
+    /// Atualiza a aparencia dos cards conforme as caracteristicas do Produto
+    /// </summary>
     private void AtualizarAparenciaCard()
     {
         if (ProdutoAtual == null) return;
