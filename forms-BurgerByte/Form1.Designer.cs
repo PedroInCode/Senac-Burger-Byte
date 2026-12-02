@@ -38,16 +38,24 @@
             flpFiltros = new FlowLayoutPanel();
             btnTodos = new back_BurgerByte.Controls.BotaoArredondado();
             btnLanches = new back_BurgerByte.Controls.BotaoArredondado();
-            lblSubtitulo = new Label();
-            lblTitulo = new Label();
-            pnl_Direita = new Panel();
             btnAcompanhamentos = new back_BurgerByte.Controls.BotaoArredondado();
             btnBebidas = new back_BurgerByte.Controls.BotaoArredondado();
             btnSobremesas = new back_BurgerByte.Controls.BotaoArredondado();
+            lblSubtitulo = new Label();
+            lblTitulo = new Label();
+            pnl_Direita = new Panel();
+            lblPedidoTitulo = new Label();
+            lblQtdItens = new Label();
+            flowLayoutPanel1 = new FlowLayoutPanel();
+            panel1 = new Panel();
+            lblTotalTexto = new Label();
+            lblTotal = new Label();
+            btnConfirmar = new back_BurgerByte.Controls.BotaoArredondado();
             pnl_Topo.SuspendLayout();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
             flpFiltros.SuspendLayout();
+            pnl_Direita.SuspendLayout();
             SuspendLayout();
             // 
             // pnl_Topo
@@ -180,37 +188,6 @@
             btnLanches.Text = "Lanches";
             btnLanches.UseVisualStyleBackColor = false;
             // 
-            // lblSubtitulo
-            // 
-            lblSubtitulo.AutoSize = true;
-            lblSubtitulo.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSubtitulo.ForeColor = Color.FromArgb(107, 116, 136);
-            lblSubtitulo.Location = new Point(20, 46);
-            lblSubtitulo.Name = "lblSubtitulo";
-            lblSubtitulo.Size = new Size(302, 15);
-            lblSubtitulo.TabIndex = 1;
-            lblSubtitulo.Text = "Selecione os produtos e informe a quantidade desejada.";
-            // 
-            // lblTitulo
-            // 
-            lblTitulo.AutoSize = true;
-            lblTitulo.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTitulo.ForeColor = Color.FromArgb(26, 34, 56);
-            lblTitulo.Location = new Point(20, 16);
-            lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(192, 30);
-            lblTitulo.TabIndex = 0;
-            lblTitulo.Text = "Monte seu pedido";
-            // 
-            // pnl_Direita
-            // 
-            pnl_Direita.BackColor = Color.White;
-            pnl_Direita.Dock = DockStyle.Fill;
-            pnl_Direita.Location = new Point(731, 3);
-            pnl_Direita.Name = "pnl_Direita";
-            pnl_Direita.Size = new Size(334, 503);
-            pnl_Direita.TabIndex = 1;
-            // 
             // btnAcompanhamentos
             // 
             btnAcompanhamentos.BackColor = Color.White;
@@ -268,6 +245,128 @@
             btnSobremesas.Text = "Sobremesas";
             btnSobremesas.UseVisualStyleBackColor = false;
             // 
+            // lblSubtitulo
+            // 
+            lblSubtitulo.AutoSize = true;
+            lblSubtitulo.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSubtitulo.ForeColor = Color.FromArgb(107, 116, 136);
+            lblSubtitulo.Location = new Point(20, 46);
+            lblSubtitulo.Name = "lblSubtitulo";
+            lblSubtitulo.Size = new Size(302, 15);
+            lblSubtitulo.TabIndex = 1;
+            lblSubtitulo.Text = "Selecione os produtos e informe a quantidade desejada.";
+            // 
+            // lblTitulo
+            // 
+            lblTitulo.AutoSize = true;
+            lblTitulo.Font = new Font("Segoe UI", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitulo.ForeColor = Color.FromArgb(26, 34, 56);
+            lblTitulo.Location = new Point(20, 16);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(192, 30);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "Monte seu pedido";
+            // 
+            // pnl_Direita
+            // 
+            pnl_Direita.BackColor = Color.White;
+            pnl_Direita.Controls.Add(btnConfirmar);
+            pnl_Direita.Controls.Add(lblTotal);
+            pnl_Direita.Controls.Add(lblTotalTexto);
+            pnl_Direita.Controls.Add(panel1);
+            pnl_Direita.Controls.Add(flowLayoutPanel1);
+            pnl_Direita.Controls.Add(lblQtdItens);
+            pnl_Direita.Controls.Add(lblPedidoTitulo);
+            pnl_Direita.Location = new Point(731, 3);
+            pnl_Direita.Name = "pnl_Direita";
+            pnl_Direita.Size = new Size(334, 503);
+            pnl_Direita.TabIndex = 1;
+            // 
+            // lblPedidoTitulo
+            // 
+            lblPedidoTitulo.AutoSize = true;
+            lblPedidoTitulo.Font = new Font("Segoe UI", 12.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPedidoTitulo.ForeColor = Color.FromArgb(26, 34, 56);
+            lblPedidoTitulo.Location = new Point(20, 16);
+            lblPedidoTitulo.Name = "lblPedidoTitulo";
+            lblPedidoTitulo.Size = new Size(101, 23);
+            lblPedidoTitulo.TabIndex = 0;
+            lblPedidoTitulo.Text = "Seu pedido";
+            // 
+            // lblQtdItens
+            // 
+            lblQtdItens.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblQtdItens.BackColor = Color.FromArgb(243, 244, 248);
+            lblQtdItens.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblQtdItens.ForeColor = Color.Black;
+            lblQtdItens.Location = new Point(244, 18);
+            lblQtdItens.Name = "lblQtdItens";
+            lblQtdItens.Size = new Size(70, 22);
+            lblQtdItens.TabIndex = 1;
+            lblQtdItens.Text = "0 Itens";
+            lblQtdItens.TextAlign = ContentAlignment.MiddleCenter;
+            // 
+            // flowLayoutPanel1
+            // 
+            flowLayoutPanel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            flowLayoutPanel1.AutoScroll = true;
+            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
+            flowLayoutPanel1.Location = new Point(20, 56);
+            flowLayoutPanel1.Name = "flowLayoutPanel1";
+            flowLayoutPanel1.Size = new Size(294, 265);
+            flowLayoutPanel1.TabIndex = 2;
+            flowLayoutPanel1.WrapContents = false;
+            // 
+            // panel1
+            // 
+            panel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            panel1.BackColor = Color.FromArgb(227, 229, 236);
+            panel1.Location = new Point(20, 333);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(294, 1);
+            panel1.TabIndex = 3;
+            // 
+            // lblTotalTexto
+            // 
+            lblTotalTexto.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            lblTotalTexto.AutoSize = true;
+            lblTotalTexto.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotalTexto.ForeColor = Color.FromArgb(26, 34, 56);
+            lblTotalTexto.Location = new Point(20, 352);
+            lblTotalTexto.Name = "lblTotalTexto";
+            lblTotalTexto.Size = new Size(90, 15);
+            lblTotalTexto.TabIndex = 4;
+            lblTotalTexto.Text = "Total do Pedido";
+            // 
+            // lblTotal
+            // 
+            lblTotal.Anchor = AnchorStyles.Bottom | AnchorStyles.Right;
+            lblTotal.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotal.Location = new Point(164, 344);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(150, 30);
+            lblTotal.TabIndex = 5;
+            lblTotal.Text = "R$ 0,00";
+            lblTotal.TextAlign = ContentAlignment.MiddleRight;
+            // 
+            // btnConfirmar
+            // 
+            btnConfirmar.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnConfirmar.BackColor = Color.FromArgb(186, 192, 204);
+            btnConfirmar.CorBorda = Color.FromArgb(227, 229, 236);
+            btnConfirmar.EspessuraBorda = 1;
+            btnConfirmar.FlatAppearance.BorderSize = 0;
+            btnConfirmar.FlatStyle = FlatStyle.Flat;
+            btnConfirmar.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnConfirmar.ForeColor = Color.White;
+            btnConfirmar.Location = new Point(20, 386);
+            btnConfirmar.Name = "btnConfirmar";
+            btnConfirmar.Raio = 15;
+            btnConfirmar.Size = new Size(294, 46);
+            btnConfirmar.TabIndex = 6;
+            btnConfirmar.Text = "Confirmar pedido";
+            btnConfirmar.UseVisualStyleBackColor = false;
+            // 
             // frmBurgerByte
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -283,6 +382,8 @@
             pnl_Esquerda.ResumeLayout(false);
             pnl_Esquerda.PerformLayout();
             flpFiltros.ResumeLayout(false);
+            pnl_Direita.ResumeLayout(false);
+            pnl_Direita.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -304,5 +405,12 @@
         private back_BurgerByte.Controls.BotaoArredondado btnAcompanhamentos;
         private back_BurgerByte.Controls.BotaoArredondado btnBebidas;
         private back_BurgerByte.Controls.BotaoArredondado btnSobremesas;
+        private Label lblPedidoTitulo;
+        private Label lblQtdItens;
+        private FlowLayoutPanel flowLayoutPanel1;
+        private Panel panel1;
+        private Label lblTotalTexto;
+        private Label lblTotal;
+        private back_BurgerByte.Controls.BotaoArredondado btnConfirmar;
     }
 }

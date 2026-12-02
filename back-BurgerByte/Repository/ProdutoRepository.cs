@@ -32,12 +32,13 @@ public class ProdutoRepository
     {
         int id = reader.GetInt32("id");
         string nome = ValidarCampo(reader["nome"]);
+        string descricao = ValidarCampo(reader["descricao"]);
         string categoria = ValidarCampo(reader["categoria"]);
         decimal preco = reader.GetDecimal("preco");
         string imagem = ValidarCampo(reader["imagem"]);
         bool disponivel = reader.GetBoolean("disponivel");
 
-        return new Produto(id, nome, categoria, preco, imagem, disponivel);
+        return new Produto(id, nome, descricao, categoria, preco, imagem, disponivel);
     }
 
     private static string ValidarCampo(object campo)
