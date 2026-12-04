@@ -31,39 +31,33 @@
             pnl_Topo = new Panel();
             lbl_Subtitulo = new Label();
             lbl_Titulo = new Label();
-            pnl_Logo = new Panel();
             tlpPainelGeral = new TableLayoutPanel();
             pnl_Esquerda = new Panel();
             flwProdutos = new FlowLayoutPanel();
             flpFiltros = new FlowLayoutPanel();
-            btnTodos = new back_BurgerByte.Controls.BotaoArredondado();
-            btnLanches = new back_BurgerByte.Controls.BotaoArredondado();
-            btnAcompanhamentos = new back_BurgerByte.Controls.BotaoArredondado();
-            btnBebidas = new back_BurgerByte.Controls.BotaoArredondado();
-            btnSobremesas = new back_BurgerByte.Controls.BotaoArredondado();
             lblSubtitulo = new Label();
             lblTitulo = new Label();
             pnl_Direita = new Panel();
-            btnConfirmar = new back_BurgerByte.Controls.BotaoArredondado();
             lblTotal = new Label();
             lblTotalTexto = new Label();
             panel1 = new Panel();
             flowLayoutPanel1 = new FlowLayoutPanel();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
+            pictureBox1 = new PictureBox();
             pnl_Topo.SuspendLayout();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
-            flpFiltros.SuspendLayout();
             pnl_Direita.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // pnl_Topo
             // 
             pnl_Topo.BackColor = Color.FromArgb(26, 34, 56);
+            pnl_Topo.Controls.Add(pictureBox1);
             pnl_Topo.Controls.Add(lbl_Subtitulo);
             pnl_Topo.Controls.Add(lbl_Titulo);
-            pnl_Topo.Controls.Add(pnl_Logo);
             pnl_Topo.Dock = DockStyle.Top;
             pnl_Topo.Location = new Point(0, 0);
             pnl_Topo.Name = "pnl_Topo";
@@ -91,14 +85,6 @@
             lbl_Titulo.Size = new Size(133, 19);
             lbl_Titulo.TabIndex = 1;
             lbl_Titulo.Text = "BURGER POINT";
-            // 
-            // pnl_Logo
-            // 
-            pnl_Logo.BackColor = Color.FromArgb(242, 181, 68);
-            pnl_Logo.Location = new Point(22, 22);
-            pnl_Logo.Name = "pnl_Logo";
-            pnl_Logo.Size = new Size(44, 44);
-            pnl_Logo.TabIndex = 0;
             // 
             // tlpPainelGeral
             // 
@@ -140,110 +126,10 @@
             // flpFiltros
             // 
             flpFiltros.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            flpFiltros.Controls.Add(btnTodos);
-            flpFiltros.Controls.Add(btnLanches);
-            flpFiltros.Controls.Add(btnAcompanhamentos);
-            flpFiltros.Controls.Add(btnBebidas);
-            flpFiltros.Controls.Add(btnSobremesas);
             flpFiltros.Location = new Point(20, 78);
             flpFiltros.Name = "flpFiltros";
             flpFiltros.Size = new Size(682, 34);
             flpFiltros.TabIndex = 2;
-            // 
-            // btnTodos
-            // 
-            btnTodos.BackColor = Color.FromArgb(26, 34, 56);
-            btnTodos.CorBorda = Color.FromArgb(227, 229, 236);
-            btnTodos.Cursor = Cursors.Hand;
-            btnTodos.EspessuraBorda = 1;
-            btnTodos.FlatAppearance.BorderColor = Color.FromArgb(227, 229, 236);
-            btnTodos.FlatStyle = FlatStyle.Flat;
-            btnTodos.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnTodos.ForeColor = Color.White;
-            btnTodos.Location = new Point(0, 0);
-            btnTodos.Margin = new Padding(0, 0, 8, 0);
-            btnTodos.Name = "btnTodos";
-            btnTodos.Raio = 15;
-            btnTodos.Size = new Size(60, 30);
-            btnTodos.TabIndex = 0;
-            btnTodos.Text = "Todos";
-            btnTodos.UseVisualStyleBackColor = false;
-            // 
-            // btnLanches
-            // 
-            btnLanches.BackColor = Color.White;
-            btnLanches.CorBorda = Color.FromArgb(227, 229, 236);
-            btnLanches.Cursor = Cursors.Hand;
-            btnLanches.EspessuraBorda = 1;
-            btnLanches.FlatAppearance.BorderColor = Color.FromArgb(227, 229, 236);
-            btnLanches.FlatStyle = FlatStyle.Flat;
-            btnLanches.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLanches.ForeColor = Color.FromArgb(26, 34, 56);
-            btnLanches.Location = new Point(68, 0);
-            btnLanches.Margin = new Padding(0, 0, 8, 0);
-            btnLanches.Name = "btnLanches";
-            btnLanches.Raio = 15;
-            btnLanches.Size = new Size(70, 30);
-            btnLanches.TabIndex = 1;
-            btnLanches.Text = "Lanches";
-            btnLanches.UseVisualStyleBackColor = false;
-            // 
-            // btnAcompanhamentos
-            // 
-            btnAcompanhamentos.BackColor = Color.White;
-            btnAcompanhamentos.CorBorda = Color.FromArgb(227, 229, 236);
-            btnAcompanhamentos.Cursor = Cursors.Hand;
-            btnAcompanhamentos.EspessuraBorda = 1;
-            btnAcompanhamentos.FlatAppearance.BorderColor = Color.FromArgb(227, 229, 236);
-            btnAcompanhamentos.FlatStyle = FlatStyle.Flat;
-            btnAcompanhamentos.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnAcompanhamentos.ForeColor = Color.FromArgb(26, 34, 56);
-            btnAcompanhamentos.Location = new Point(146, 0);
-            btnAcompanhamentos.Margin = new Padding(0, 0, 8, 0);
-            btnAcompanhamentos.Name = "btnAcompanhamentos";
-            btnAcompanhamentos.Raio = 15;
-            btnAcompanhamentos.Size = new Size(130, 30);
-            btnAcompanhamentos.TabIndex = 2;
-            btnAcompanhamentos.Text = "Acompanhamentos";
-            btnAcompanhamentos.UseVisualStyleBackColor = false;
-            // 
-            // btnBebidas
-            // 
-            btnBebidas.BackColor = Color.White;
-            btnBebidas.CorBorda = Color.FromArgb(227, 229, 236);
-            btnBebidas.Cursor = Cursors.Hand;
-            btnBebidas.EspessuraBorda = 1;
-            btnBebidas.FlatAppearance.BorderColor = Color.FromArgb(227, 229, 236);
-            btnBebidas.FlatStyle = FlatStyle.Flat;
-            btnBebidas.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnBebidas.ForeColor = Color.FromArgb(26, 34, 56);
-            btnBebidas.Location = new Point(284, 0);
-            btnBebidas.Margin = new Padding(0, 0, 8, 0);
-            btnBebidas.Name = "btnBebidas";
-            btnBebidas.Raio = 15;
-            btnBebidas.Size = new Size(75, 30);
-            btnBebidas.TabIndex = 4;
-            btnBebidas.Text = "Bebidas";
-            btnBebidas.UseVisualStyleBackColor = false;
-            // 
-            // btnSobremesas
-            // 
-            btnSobremesas.BackColor = Color.White;
-            btnSobremesas.CorBorda = Color.FromArgb(227, 229, 236);
-            btnSobremesas.Cursor = Cursors.Hand;
-            btnSobremesas.EspessuraBorda = 1;
-            btnSobremesas.FlatAppearance.BorderColor = Color.FromArgb(227, 229, 236);
-            btnSobremesas.FlatStyle = FlatStyle.Flat;
-            btnSobremesas.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnSobremesas.ForeColor = Color.FromArgb(26, 34, 56);
-            btnSobremesas.Location = new Point(367, 0);
-            btnSobremesas.Margin = new Padding(0, 0, 8, 0);
-            btnSobremesas.Name = "btnSobremesas";
-            btnSobremesas.Raio = 15;
-            btnSobremesas.Size = new Size(95, 30);
-            btnSobremesas.TabIndex = 5;
-            btnSobremesas.Text = "Sobremesas";
-            btnSobremesas.UseVisualStyleBackColor = false;
             // 
             // lblSubtitulo
             // 
@@ -270,7 +156,6 @@
             // pnl_Direita
             // 
             pnl_Direita.BackColor = Color.White;
-            pnl_Direita.Controls.Add(btnConfirmar);
             pnl_Direita.Controls.Add(lblTotal);
             pnl_Direita.Controls.Add(lblTotalTexto);
             pnl_Direita.Controls.Add(panel1);
@@ -281,24 +166,6 @@
             pnl_Direita.Name = "pnl_Direita";
             pnl_Direita.Size = new Size(334, 503);
             pnl_Direita.TabIndex = 1;
-            // 
-            // btnConfirmar
-            // 
-            btnConfirmar.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            btnConfirmar.BackColor = Color.FromArgb(186, 192, 204);
-            btnConfirmar.CorBorda = Color.FromArgb(227, 229, 236);
-            btnConfirmar.EspessuraBorda = 1;
-            btnConfirmar.FlatAppearance.BorderSize = 0;
-            btnConfirmar.FlatStyle = FlatStyle.Flat;
-            btnConfirmar.Font = new Font("Segoe UI Semibold", 15.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnConfirmar.ForeColor = Color.White;
-            btnConfirmar.Location = new Point(20, 386);
-            btnConfirmar.Name = "btnConfirmar";
-            btnConfirmar.Raio = 15;
-            btnConfirmar.Size = new Size(294, 46);
-            btnConfirmar.TabIndex = 6;
-            btnConfirmar.Text = "Confirmar pedido";
-            btnConfirmar.UseVisualStyleBackColor = false;
             // 
             // lblTotal
             // 
@@ -367,6 +234,14 @@
             lblPedidoTitulo.TabIndex = 0;
             lblPedidoTitulo.Text = "Seu pedido";
             // 
+            // pictureBox1
+            // 
+            pictureBox1.Location = new Point(15, 16);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(51, 50);
+            pictureBox1.TabIndex = 3;
+            pictureBox1.TabStop = false;
+            // 
             // frmBurgerByte
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -376,22 +251,21 @@
             Controls.Add(pnl_Topo);
             Name = "frmBurgerByte";
             Text = "frmBurgerByte";
-            Load += this.frmBurgerByte_Load;
+            Load += frmBurgerByte_Load;
             pnl_Topo.ResumeLayout(false);
             pnl_Topo.PerformLayout();
             tlpPainelGeral.ResumeLayout(false);
             pnl_Esquerda.ResumeLayout(false);
             pnl_Esquerda.PerformLayout();
-            flpFiltros.ResumeLayout(false);
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
         private Panel pnl_Topo;
-        private Panel pnl_Logo;
         private Label lbl_Titulo;
         private Label lbl_Subtitulo;
         internal TableLayoutPanel tlpPainelGeral;
@@ -413,5 +287,6 @@
         private Label lblTotalTexto;
         private Label lblTotal;
         private back_BurgerByte.Controls.BotaoArredondado btnConfirmar;
+        private PictureBox pictureBox1;
     }
 }
