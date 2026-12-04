@@ -44,18 +44,18 @@
             flowLayoutPanel1 = new FlowLayoutPanel();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
-            pictureBox1 = new PictureBox();
+            picIconForms = new PictureBox();
             pnl_Topo.SuspendLayout();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
             pnl_Direita.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             SuspendLayout();
             // 
             // pnl_Topo
             // 
             pnl_Topo.BackColor = Color.FromArgb(26, 34, 56);
-            pnl_Topo.Controls.Add(pictureBox1);
+            pnl_Topo.Controls.Add(picIconForms);
             pnl_Topo.Controls.Add(lbl_Subtitulo);
             pnl_Topo.Controls.Add(lbl_Titulo);
             pnl_Topo.Dock = DockStyle.Top;
@@ -234,13 +234,15 @@
             lblPedidoTitulo.TabIndex = 0;
             lblPedidoTitulo.Text = "Seu pedido";
             // 
-            // pictureBox1
+            // picIconForms
             // 
-            pictureBox1.Location = new Point(15, 16);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(51, 50);
-            pictureBox1.TabIndex = 3;
-            pictureBox1.TabStop = false;
+            picIconForms.Image = Properties.Resources.IconBurgerByte;
+            picIconForms.Location = new Point(15, 16);
+            picIconForms.Name = "picIconForms";
+            picIconForms.Size = new Size(51, 50);
+            picIconForms.SizeMode = PictureBoxSizeMode.Zoom;
+            picIconForms.TabIndex = 3;
+            picIconForms.TabStop = false;
             // 
             // frmBurgerByte
             // 
@@ -259,7 +261,7 @@
             pnl_Esquerda.PerformLayout();
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)picIconForms).EndInit();
             ResumeLayout(false);
         }
 
@@ -287,6 +289,6 @@
         private Label lblTotalTexto;
         private Label lblTotal;
         private back_BurgerByte.Controls.BotaoArredondado btnConfirmar;
-        private PictureBox pictureBox1;
+        private PictureBox picIconForms;
     }
 }
