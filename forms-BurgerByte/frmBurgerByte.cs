@@ -75,10 +75,14 @@ public partial class frmBurgerByte : Form
 
         foreach(var p in  _pedido.Itens)
         {
-            ctr_ItemPedido itemPedido = new();
-            itemPedido.ItemVendaAtual = p;
+            ctr_ItemPedido linha = new();
+            linha.ItemVendaAtual = p;
 
-            flwItemPedido.Controls.Add(itemPedido);
+            linha.AoRemover += Linha_AoRemover;
+            linha.AoAumentar += Linha_AoAumentar;
+            linha.AoDiminuir += Linha_AoDiminuir;
+
+            flwItemPedido.Controls.Add(linha);
         }
 
         lblTotal.Text = _pedido.vTotal.ToString("C2");
@@ -86,5 +90,38 @@ public partial class frmBurgerByte : Form
         else { lblPedidoVazio.Visible = true; }
 
         lblQtdItens.Text = $"{_pedido.QuatidadeTotal.ToString()} itens";
+    }
+
+    private void Linha_AoRemover(object sender, EventArgs e)
+    {
+        var linha = (ctr_ItemPedido)sender;
+
+        _pedido.Itens.Remove(linha.ItemVendaAtual);
+
+        AtualizarPedido();
+    }
+
+    private void Linha_AoAumentar(object sender, EventArgs e)
+    {
+        var linha = (ctr_ItemPedido)sender;
+
+        linha.ItemVendaAtual.Quantidade += 1;
+
+        AtualizarPedido();
+    }
+
+    private void Linha_AoDiminuir(object sender, EventArgs e)
+    {
+        var linha = (ctr_ItemPedido)sender;
+
+        if(linha.ItemVendaAtual.Quantidade == 1)
+        {
+            _pedido.Itens.Remove(linha.ItemVendaAtual);
+        }
+
+        linha.ItemVendaAtual.Quantidade -= 1;
+
+
+        AtualizarPedido();
     }
 }

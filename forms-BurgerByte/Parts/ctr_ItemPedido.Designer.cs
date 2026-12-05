@@ -84,6 +84,7 @@
             btnMenos.TabIndex = 3;
             btnMenos.Text = "–";
             btnMenos.UseVisualStyleBackColor = false;
+            btnMenos.Click += btnMenos_Click;
             // 
             // btnMais
             // 
@@ -101,6 +102,7 @@
             btnMais.TabIndex = 4;
             btnMais.Text = "+";
             btnMais.UseVisualStyleBackColor = false;
+            btnMais.Click += btnMais_Click;
             // 
             // btnRemover
             // 
@@ -118,6 +120,7 @@
             btnRemover.TabIndex = 5;
             btnRemover.Text = "×";
             btnRemover.UseVisualStyleBackColor = false;
+            btnRemover.Click += btnRemover_Click;
             // 
             // flowLayoutPanel1
             // 

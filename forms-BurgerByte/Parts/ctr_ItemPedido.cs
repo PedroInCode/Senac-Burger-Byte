@@ -17,6 +17,10 @@ public partial class ctr_ItemPedido : UserControl
 
     public ItemVenda ItemVendaAtual { get => _itemVenda; set => _itemVenda = value; }
 
+    public EventHandler AoRemover;
+    public EventHandler AoDiminuir;
+    public EventHandler AoAumentar;
+
     public ctr_ItemPedido()
     {
         InitializeComponent();
@@ -35,4 +39,18 @@ public partial class ctr_ItemPedido : UserControl
         lblDetalhe.Text = $"{ItemVendaAtual.Quantidade} x {ItemVendaAtual.Produto.Preco:C2}";
     }
 
+    private void btnMenos_Click(object sender, EventArgs e)
+    {
+        AoDiminuir?.Invoke(this, EventArgs.Empty);
+    }
+
+    private void btnRemover_Click(object sender, EventArgs e)
+    {
+        AoRemover?.Invoke(this, EventArgs.Empty);
+    }
+
+    private void btnMais_Click(object sender, EventArgs e)
+    {
+        AoAumentar?.Invoke(this, EventArgs.Empty);
+    }
 }

@@ -16,11 +16,7 @@ public class ItemVenda
     public int Quantidade
     {
         get => _quantidade;
-        set
-        {
-            if(value <= 0) throw new ArgumentException("A quantidade deve ser maior que zero.");
-            _quantidade = value;
-        }
+        set => _quantidade = value;
     }
 
     // Expression-bodied property (propriedade com corpo de expressão)

@@ -37,6 +37,7 @@ public partial class ctr_ProdutoCard : UserControl
     private void btnAdicionar_Click(object sender, EventArgs e)
     {
         AoAdicionar?.Invoke(this, EventArgs.Empty);
+        this.nudQuantidade.Value = 1;
     }
 
     /// <summary>
