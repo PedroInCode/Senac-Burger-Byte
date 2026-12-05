@@ -31,7 +31,16 @@ public partial class frmBurgerByte : Form
             ctr_ProdutoCard card = new();
             card.ProdutoAtual = p;
 
+            card.AoAdicionar += Card_AoAdicionar;
+
             flwProdutos.Controls.Add(card);
         }
+    }
+
+    public void Card_AoAdicionar(object sender, EventArgs e)
+    {
+        var card = (ctr_ProdutoCard)sender;
+
+        MessageBox.Show(card.ProdutoAtual.Nome);
     }
 }

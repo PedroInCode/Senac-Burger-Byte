@@ -33,7 +33,7 @@
             lblDescricao = new Label();
             lblPreco = new Label();
             nudQuantidade = new NumericUpDown();
-            botaoArredondado1 = new back_BurgerByte.Controls.BotaoArredondado();
+            btnAdicionar = new back_BurgerByte.Controls.BotaoArredondado();
             ((System.ComponentModel.ISupportInitialize)picProduto).BeginInit();
             ((System.ComponentModel.ISupportInitialize)nudQuantidade).BeginInit();
             SuspendLayout();
@@ -90,30 +90,31 @@
             nudQuantidade.TextAlign = HorizontalAlignment.Center;
             nudQuantidade.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
-            // botaoArredondado1
+            // btnAdicionar
             // 
-            botaoArredondado1.BackColor = Color.FromArgb(242, 181, 68);
-            botaoArredondado1.CorBorda = Color.FromArgb(227, 229, 236);
-            botaoArredondado1.EspessuraBorda = 1;
-            botaoArredondado1.FlatAppearance.BorderColor = Color.FromArgb(242, 181, 68);
-            botaoArredondado1.FlatAppearance.BorderSize = 0;
-            botaoArredondado1.FlatStyle = FlatStyle.Flat;
-            botaoArredondado1.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            botaoArredondado1.ForeColor = Color.FromArgb(26, 34, 56);
-            botaoArredondado1.Location = new Point(95, 202);
-            botaoArredondado1.Name = "botaoArredondado1";
-            botaoArredondado1.Raio = 15;
-            botaoArredondado1.Size = new Size(96, 32);
-            botaoArredondado1.TabIndex = 5;
-            botaoArredondado1.Text = "Adicionar";
-            botaoArredondado1.UseVisualStyleBackColor = false;
+            btnAdicionar.BackColor = Color.FromArgb(242, 181, 68);
+            btnAdicionar.CorBorda = Color.FromArgb(227, 229, 236);
+            btnAdicionar.EspessuraBorda = 1;
+            btnAdicionar.FlatAppearance.BorderColor = Color.FromArgb(242, 181, 68);
+            btnAdicionar.FlatAppearance.BorderSize = 0;
+            btnAdicionar.FlatStyle = FlatStyle.Flat;
+            btnAdicionar.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnAdicionar.ForeColor = Color.FromArgb(26, 34, 56);
+            btnAdicionar.Location = new Point(95, 202);
+            btnAdicionar.Name = "btnAdicionar";
+            btnAdicionar.Raio = 15;
+            btnAdicionar.Size = new Size(96, 32);
+            btnAdicionar.TabIndex = 5;
+            btnAdicionar.Text = "Adicionar";
+            btnAdicionar.UseVisualStyleBackColor = false;
+            btnAdicionar.Click += btnAdicionar_Click;
             // 
             // ctr_ProdutoCard
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            Controls.Add(botaoArredondado1);
+            Controls.Add(btnAdicionar);
             Controls.Add(nudQuantidade);
             Controls.Add(lblPreco);
             Controls.Add(lblDescricao);
@@ -122,6 +123,7 @@
             Margin = new Padding(4);
             Name = "ctr_ProdutoCard";
             Size = new Size(210, 245);
+            Load += ctr_ProdutoCard_Load;
             ((System.ComponentModel.ISupportInitialize)picProduto).EndInit();
             ((System.ComponentModel.ISupportInitialize)nudQuantidade).EndInit();
             ResumeLayout(false);
@@ -134,6 +136,6 @@
         private Label lblDescricao;
         private Label lblPreco;
         private NumericUpDown nudQuantidade;
-        private back_BurgerByte.Controls.BotaoArredondado botaoArredondado1;
+        private back_BurgerByte.Controls.BotaoArredondado btnAdicionar;
     }
 }

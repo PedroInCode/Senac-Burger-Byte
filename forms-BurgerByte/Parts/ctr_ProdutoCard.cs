@@ -15,24 +15,28 @@ namespace forms_BurgerByte.Parts;
 public partial class ctr_ProdutoCard : UserControl
 {
     private Produto _produtoAtual;
-    public Produto ProdutoAtual
-    {
-        get => _produtoAtual;
-        set
-        {
-            _produtoAtual = value;
-            AtualizarAparenciaCard();
-        }
-    }
+    public Produto ProdutoAtual { get => _produtoAtual; set => _produtoAtual = value; }
 
     private Color CategoriaLanches = Color.FromArgb(255, 241, 208);
     private Color CategoriaAcompanhamentos = Color.FromArgb(221, 243, 228);
     private Color CategoriaBebidas = Color.FromArgb(214, 231, 251);
     private Color CategoriaSobremesas = Color.FromArgb(243, 221, 240);
 
+    public EventHandler AoAdicionar;
+    public int Quantidade => (int)nudQuantidade.Value;
+
     public ctr_ProdutoCard()
     {
         InitializeComponent();
+    }
+    private void ctr_ProdutoCard_Load(object sender, EventArgs e)
+    {
+        AtualizarAparenciaCard();
+    }
+
+    private void btnAdicionar_Click(object sender, EventArgs e)
+    {
+        AoAdicionar?.Invoke(this, EventArgs.Empty);
     }
 
     /// <summary>

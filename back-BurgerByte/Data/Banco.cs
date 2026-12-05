@@ -6,7 +6,7 @@ namespace back_BurgerByte.Data;
 public class Banco
 {
     // String de conexão com os dados do servidor MySQL/MariaDB
-    private static readonly string stringDeConexao = "Server=Servidor;Port=3306;Database=totem_lanchonete;Uid=admin;Pwd=Senha!;SslMode=None;Connection Timeout=15;";
+    private static readonly string stringDeConexao = "Server=SERVIDOR;Port=3306;Database=totem_lanchonete;Uid=admin;Pwd=SENHA!;SslMode=None;Connection Timeout=15;";
 
     /// <summary>
     /// Testa a conexão com o banco de dados e exibe a versão atual.
