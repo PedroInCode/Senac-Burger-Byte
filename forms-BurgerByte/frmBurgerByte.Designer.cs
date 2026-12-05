@@ -45,11 +45,13 @@
             flowLayoutPanel1 = new FlowLayoutPanel();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
+            lblPedidoVazio = new Label();
             pnl_Topo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
             pnl_Direita.SuspendLayout();
+            flowLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
             // pnl_Topo
@@ -213,6 +215,7 @@
             // 
             flowLayoutPanel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             flowLayoutPanel1.AutoScroll = true;
+            flowLayoutPanel1.Controls.Add(lblPedidoVazio);
             flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
             flowLayoutPanel1.Location = new Point(20, 56);
             flowLayoutPanel1.Name = "flowLayoutPanel1";
@@ -244,6 +247,18 @@
             lblPedidoTitulo.TabIndex = 0;
             lblPedidoTitulo.Text = "Seu pedido";
             // 
+            // lblPedidoVazio
+            // 
+            lblPedidoVazio.AutoSize = true;
+            lblPedidoVazio.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPedidoVazio.ForeColor = Color.FromArgb(107, 116, 136);
+            lblPedidoVazio.Location = new Point(3, 0);
+            lblPedidoVazio.Name = "lblPedidoVazio";
+            lblPedidoVazio.Size = new Size(274, 30);
+            lblPedidoVazio.TabIndex = 0;
+            lblPedidoVazio.Text = "Seu pedido ainda está vazio. Adicione um produto para começar.";
+            lblPedidoVazio.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // frmBurgerByte
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -264,6 +279,8 @@
             pnl_Esquerda.PerformLayout();
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
+            flowLayoutPanel1.ResumeLayout(false);
+            flowLayoutPanel1.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -292,5 +309,6 @@
         private Label lblTotal;
         private back_BurgerByte.Controls.BotaoArredondado btnConfirmar;
         private PictureBox picIconForms;
+        private Label lblPedidoVazio;
     }
 }
