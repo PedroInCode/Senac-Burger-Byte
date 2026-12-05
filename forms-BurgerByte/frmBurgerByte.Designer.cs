@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             pnl_Topo = new Panel();
+            picIconForms = new PictureBox();
             lbl_Subtitulo = new Label();
             lbl_Titulo = new Label();
             tlpPainelGeral = new TableLayoutPanel();
@@ -44,12 +45,11 @@
             flowLayoutPanel1 = new FlowLayoutPanel();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
-            picIconForms = new PictureBox();
             pnl_Topo.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
             pnl_Direita.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             SuspendLayout();
             // 
             // pnl_Topo
@@ -63,6 +63,16 @@
             pnl_Topo.Name = "pnl_Topo";
             pnl_Topo.Size = new Size(1068, 88);
             pnl_Topo.TabIndex = 0;
+            // 
+            // picIconForms
+            // 
+            picIconForms.Image = Properties.Resources.IconBurgerByte;
+            picIconForms.Location = new Point(15, 16);
+            picIconForms.Name = "picIconForms";
+            picIconForms.Size = new Size(51, 50);
+            picIconForms.SizeMode = PictureBoxSizeMode.Zoom;
+            picIconForms.TabIndex = 3;
+            picIconForms.TabStop = false;
             // 
             // lbl_Subtitulo
             // 
@@ -234,16 +244,6 @@
             lblPedidoTitulo.TabIndex = 0;
             lblPedidoTitulo.Text = "Seu pedido";
             // 
-            // picIconForms
-            // 
-            picIconForms.Image = Properties.Resources.IconBurgerByte;
-            picIconForms.Location = new Point(15, 16);
-            picIconForms.Name = "picIconForms";
-            picIconForms.Size = new Size(51, 50);
-            picIconForms.SizeMode = PictureBoxSizeMode.Zoom;
-            picIconForms.TabIndex = 3;
-            picIconForms.TabStop = false;
-            // 
             // frmBurgerByte
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -251,17 +251,19 @@
             ClientSize = new Size(1068, 597);
             Controls.Add(tlpPainelGeral);
             Controls.Add(pnl_Topo);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             Name = "frmBurgerByte";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "frmBurgerByte";
             Load += frmBurgerByte_Load;
             pnl_Topo.ResumeLayout(false);
             pnl_Topo.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)picIconForms).EndInit();
             tlpPainelGeral.ResumeLayout(false);
             pnl_Esquerda.ResumeLayout(false);
             pnl_Esquerda.PerformLayout();
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)picIconForms).EndInit();
             ResumeLayout(false);
         }
 

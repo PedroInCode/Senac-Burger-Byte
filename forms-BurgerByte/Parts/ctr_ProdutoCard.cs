@@ -54,6 +54,11 @@ public partial class ctr_ProdutoCard : UserControl
             "Sobremesas" => CategoriaSobremesas,
             _ => this.picProduto.BackColor
         };
+
+        if (!string.IsNullOrWhiteSpace(ProdutoAtual.Imagem))
+        {
+            this.picProduto.Image = Image.FromFile(ProdutoAtual.Imagem);
+        }
     }
 
 }

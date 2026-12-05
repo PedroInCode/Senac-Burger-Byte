@@ -10,6 +10,64 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="img\BatataFrita.png" />
+    <None Remove="img\brawnie.png" />
+    <None Remove="img\casquinha.png" />
+    <None Remove="img\CebolaFrita.png" />
+    <None Remove="img\FrangoFrito.png" />
+    <None Remove="img\milkshake.png" />
+    <None Remove="img\Nuggets.png" />
+    <None Remove="img\RefrigeranteLata.png" />
+    <None Remove="img\SucoNatural.png" />
+    <None Remove="img\tortaMaca.png" />
+    <None Remove="img\xBacon.png" />
+    <None Remove="img\xBurger.png" />
+    <None Remove="img\xSalada.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="img\BatataFrita.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\brawnie.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\casquinha.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\CebolaFrita.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\FrangoFrito.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\milkshake.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\Nuggets.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\RefrigeranteLata.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\SucoNatural.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\tortaMaca.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\xBacon.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\xBurger.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="img\xSalada.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\back-BurgerByte\back-BurgerByte.csproj" />
   </ItemGroup>
 
