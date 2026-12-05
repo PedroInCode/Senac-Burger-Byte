@@ -39,13 +39,14 @@
             lblSubtitulo = new Label();
             lblTitulo = new Label();
             pnl_Direita = new Panel();
+            btnConfirmarPedido = new back_BurgerByte.Controls.BotaoArredondado();
             lblTotal = new Label();
             lblTotalTexto = new Label();
             panel1 = new Panel();
             flwItemPedido = new FlowLayoutPanel();
+            lblPedidoVazio = new Label();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
-            lblPedidoVazio = new Label();
             pnl_Topo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             tlpPainelGeral.SuspendLayout();
@@ -168,6 +169,7 @@
             // pnl_Direita
             // 
             pnl_Direita.BackColor = Color.White;
+            pnl_Direita.Controls.Add(btnConfirmarPedido);
             pnl_Direita.Controls.Add(lblTotal);
             pnl_Direita.Controls.Add(lblTotalTexto);
             pnl_Direita.Controls.Add(panel1);
@@ -178,6 +180,25 @@
             pnl_Direita.Name = "pnl_Direita";
             pnl_Direita.Size = new Size(334, 503);
             pnl_Direita.TabIndex = 1;
+            // 
+            // btnConfirmarPedido
+            // 
+            btnConfirmarPedido.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            btnConfirmarPedido.BackColor = Color.FromArgb(186, 192, 204);
+            btnConfirmarPedido.CorBorda = Color.FromArgb(227, 229, 236);
+            btnConfirmarPedido.Enabled = false;
+            btnConfirmarPedido.EspessuraBorda = 0;
+            btnConfirmarPedido.FlatAppearance.BorderSize = 0;
+            btnConfirmarPedido.FlatStyle = FlatStyle.Flat;
+            btnConfirmarPedido.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnConfirmarPedido.ForeColor = Color.White;
+            btnConfirmarPedido.Location = new Point(20, 386);
+            btnConfirmarPedido.Name = "btnConfirmarPedido";
+            btnConfirmarPedido.Raio = 15;
+            btnConfirmarPedido.Size = new Size(294, 46);
+            btnConfirmarPedido.TabIndex = 6;
+            btnConfirmarPedido.Text = "ConfirmarPedido";
+            btnConfirmarPedido.UseVisualStyleBackColor = false;
             // 
             // lblTotal
             // 
@@ -223,6 +244,18 @@
             flwItemPedido.TabIndex = 2;
             flwItemPedido.WrapContents = false;
             // 
+            // lblPedidoVazio
+            // 
+            lblPedidoVazio.AutoSize = true;
+            lblPedidoVazio.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblPedidoVazio.ForeColor = Color.FromArgb(107, 116, 136);
+            lblPedidoVazio.Location = new Point(3, 0);
+            lblPedidoVazio.Name = "lblPedidoVazio";
+            lblPedidoVazio.Size = new Size(274, 30);
+            lblPedidoVazio.TabIndex = 0;
+            lblPedidoVazio.Text = "Seu pedido ainda está vazio. Adicione um produto para começar.";
+            lblPedidoVazio.TextAlign = ContentAlignment.MiddleCenter;
+            // 
             // lblQtdItens
             // 
             lblQtdItens.Anchor = AnchorStyles.Top | AnchorStyles.Right;
@@ -246,18 +279,6 @@
             lblPedidoTitulo.Size = new Size(101, 23);
             lblPedidoTitulo.TabIndex = 0;
             lblPedidoTitulo.Text = "Seu pedido";
-            // 
-            // lblPedidoVazio
-            // 
-            lblPedidoVazio.AutoSize = true;
-            lblPedidoVazio.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblPedidoVazio.ForeColor = Color.FromArgb(107, 116, 136);
-            lblPedidoVazio.Location = new Point(3, 0);
-            lblPedidoVazio.Name = "lblPedidoVazio";
-            lblPedidoVazio.Size = new Size(274, 30);
-            lblPedidoVazio.TabIndex = 0;
-            lblPedidoVazio.Text = "Seu pedido ainda está vazio. Adicione um produto para começar.";
-            lblPedidoVazio.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // frmBurgerByte
             // 
@@ -307,8 +328,8 @@
         private Panel panel1;
         private Label lblTotalTexto;
         private Label lblTotal;
-        private back_BurgerByte.Controls.BotaoArredondado btnConfirmar;
         private PictureBox picIconForms;
         private Label lblPedidoVazio;
+        private back_BurgerByte.Controls.BotaoArredondado btnConfirmarPedido;
     }
 }

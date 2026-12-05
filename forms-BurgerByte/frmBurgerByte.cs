@@ -90,6 +90,17 @@ public partial class frmBurgerByte : Form
         else { lblPedidoVazio.Visible = true; }
 
         lblQtdItens.Text = $"{_pedido.QuatidadeTotal.ToString()} itens";
+
+        if(_pedido.Itens.Count > 0)
+        {
+            this.btnConfirmarPedido.Enabled = true;
+            this.btnConfirmarPedido.BackColor = Color.FromArgb(31, 122, 77);
+        }
+        else if (_pedido.Itens.Count <= 0)
+        {
+            this.btnConfirmarPedido.Enabled= false;
+            this.btnConfirmarPedido.BackColor = Color.FromArgb(186, 192, 204);
+        }
     }
 
     private void Linha_AoRemover(object sender, EventArgs e)
