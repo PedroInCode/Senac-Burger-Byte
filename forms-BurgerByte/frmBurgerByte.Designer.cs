@@ -42,7 +42,7 @@
             lblTotal = new Label();
             lblTotalTexto = new Label();
             panel1 = new Panel();
-            flowLayoutPanel1 = new FlowLayoutPanel();
+            flwItemPedido = new FlowLayoutPanel();
             lblQtdItens = new Label();
             lblPedidoTitulo = new Label();
             lblPedidoVazio = new Label();
@@ -51,7 +51,7 @@
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
             pnl_Direita.SuspendLayout();
-            flowLayoutPanel1.SuspendLayout();
+            flwItemPedido.SuspendLayout();
             SuspendLayout();
             // 
             // pnl_Topo
@@ -171,7 +171,7 @@
             pnl_Direita.Controls.Add(lblTotal);
             pnl_Direita.Controls.Add(lblTotalTexto);
             pnl_Direita.Controls.Add(panel1);
-            pnl_Direita.Controls.Add(flowLayoutPanel1);
+            pnl_Direita.Controls.Add(flwItemPedido);
             pnl_Direita.Controls.Add(lblQtdItens);
             pnl_Direita.Controls.Add(lblPedidoTitulo);
             pnl_Direita.Location = new Point(731, 3);
@@ -211,17 +211,17 @@
             panel1.Size = new Size(294, 1);
             panel1.TabIndex = 3;
             // 
-            // flowLayoutPanel1
+            // flwItemPedido
             // 
-            flowLayoutPanel1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
-            flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.Controls.Add(lblPedidoVazio);
-            flowLayoutPanel1.FlowDirection = FlowDirection.TopDown;
-            flowLayoutPanel1.Location = new Point(20, 56);
-            flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(294, 265);
-            flowLayoutPanel1.TabIndex = 2;
-            flowLayoutPanel1.WrapContents = false;
+            flwItemPedido.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            flwItemPedido.AutoScroll = true;
+            flwItemPedido.Controls.Add(lblPedidoVazio);
+            flwItemPedido.FlowDirection = FlowDirection.TopDown;
+            flwItemPedido.Location = new Point(20, 56);
+            flwItemPedido.Name = "flwItemPedido";
+            flwItemPedido.Size = new Size(294, 265);
+            flwItemPedido.TabIndex = 2;
+            flwItemPedido.WrapContents = false;
             // 
             // lblQtdItens
             // 
@@ -279,8 +279,8 @@
             pnl_Esquerda.PerformLayout();
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
-            flowLayoutPanel1.ResumeLayout(false);
-            flowLayoutPanel1.PerformLayout();
+            flwItemPedido.ResumeLayout(false);
+            flwItemPedido.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -303,7 +303,7 @@
         private back_BurgerByte.Controls.BotaoArredondado btnSobremesas;
         private Label lblPedidoTitulo;
         private Label lblQtdItens;
-        private FlowLayoutPanel flowLayoutPanel1;
+        private FlowLayoutPanel flwItemPedido;
         private Panel panel1;
         private Label lblTotalTexto;
         private Label lblTotal;

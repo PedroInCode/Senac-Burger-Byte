@@ -6,6 +6,10 @@ namespace forms_BurgerByte;
 
 public partial class frmBurgerByte : Form
 {
+
+    private List<Produto> _listProdutos;
+    private Venda _pedido = new Venda();
+
     public frmBurgerByte()
     {
         InitializeComponent();
@@ -22,11 +26,11 @@ public partial class frmBurgerByte : Form
     private void CarregarDadosEMontarVisualizacao()
     {
         //IEnumerable - Uma lista somente leitura que desempenha melhor que um List.
-        IEnumerable<Produto> listaProdutos = ProdutoRepository.ListarTodos();
+        this._listProdutos = ProdutoRepository.ListarTodos();
 
         flwProdutos.Controls.Clear();
 
-        foreach(var p in listaProdutos)
+        foreach(var p in _listProdutos)
         {
             ctr_ProdutoCard card = new();
             card.ProdutoAtual = p;
@@ -39,8 +43,48 @@ public partial class frmBurgerByte : Form
 
     public void Card_AoAdicionar(object sender, EventArgs e)
     {
-        var card = (ctr_ProdutoCard)sender;
+        var card = (ctr_ProdutoCard)sender; 
 
-        MessageBox.Show(card.ProdutoAtual.Nome);
+        Produto produto = card.ProdutoAtual;
+
+        int quantidade = card.Quantidade;
+
+        ItemVenda existente = _pedido.Itens.FirstOrDefault(item => item.Produto.Id == produto.Id)!;
+
+        if (existente == null)
+        {
+            ItemVenda item = new();
+            item.Produto = card.ProdutoAtual;
+            item.Quantidade = card.Quantidade;
+            item.PrecoUnitario = card.ProdutoAtual.Preco;
+
+            _pedido.Itens.Add(item);
+        }
+        else
+        {
+            existente.Quantidade += quantidade;
+        }
+
+        AtualizarPedido();
+
+    }
+
+    private void AtualizarPedido()
+    {
+        flwItemPedido.Controls.Clear();
+
+        foreach(var p in  _pedido.Itens)
+        {
+            ctr_ItemPedido itemPedido = new();
+            itemPedido.ItemVendaAtual = p;
+
+            flwItemPedido.Controls.Add(itemPedido);
+        }
+
+        lblTotal.Text = _pedido.vTotal.ToString("C2");
+        if (_pedido.Itens.Count > 0) { lblPedidoVazio.Visible = false; }
+        else { lblPedidoVazio.Visible = true; }
+
+        lblQtdItens.Text = $"{_pedido.QuatidadeTotal.ToString()} itens";
     }
 }

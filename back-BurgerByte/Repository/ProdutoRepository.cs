@@ -8,7 +8,7 @@ namespace back_BurgerByte.Repository;
 
 public class ProdutoRepository
 {
-    public static IEnumerable<Produto> ListarTodos()
+    public static List<Produto> ListarTodos()
     {
         List<Produto> produtos = new List<Produto>();
 

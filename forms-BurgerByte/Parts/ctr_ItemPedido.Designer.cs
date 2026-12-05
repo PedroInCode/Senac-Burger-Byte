@@ -143,6 +143,7 @@
             Margin = new Padding(0);
             Name = "ctr_ItemPedido";
             Size = new Size(272, 88);
+            Load += ctr_ItemPedido_Load;
             ResumeLayout(false);
         }
 

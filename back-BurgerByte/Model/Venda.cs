@@ -13,4 +13,6 @@ public class Venda
 
     //Metodo .Sum() usado para calcular o subtotal de cada item da lista _itens.
     public decimal vTotal => Itens.Sum(item => item.Subtotal);
+
+    public int QuatidadeTotal => Itens.Sum(item => item.Quantidade);
 }
