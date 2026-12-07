@@ -7,7 +7,7 @@ namespace back_BurgerByte.Repository;
 
 public class ProdutoRepository
 {
-    /// <summary>
+  /// <summary>
     /// Pega todos os produtos cadastrados no banco de dados e retorna uma lista de objetos Produto.
     /// </summary>
     public static List<Produto> ListarTodos()

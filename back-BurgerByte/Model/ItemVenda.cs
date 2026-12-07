@@ -3,12 +3,14 @@ namespace back_BurgerByte.Model;
 
 public class ItemVenda
 {
+    //Propriedades Privadas
     private int _id;
     private int _vendaId;
     private Produto _produto;
     private int _quantidade;
     private decimal _precoUnitario;
 
+    //Propriedades Públicas
     public int Id { get => _id; set => _id = value; }
     public int VendaId { get => _vendaId; set => _vendaId = value; }
     public Produto Produto { get => _produto; set => _produto = value; }

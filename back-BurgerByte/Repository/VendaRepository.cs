@@ -6,7 +6,7 @@ namespace back_BurgerByte.Repository;
 
 public class VendaRepository
 {
-    /// <summary>
+  /// <summary>
     /// Metodo para inserir uma venda no banco de dados e retornar o ID da venda inserida.
     /// </summary>
     public static int InserirVenda(Venda venda)
