@@ -36,6 +36,11 @@
             pnl_Esquerda = new Panel();
             flwProdutos = new FlowLayoutPanel();
             flpFiltros = new FlowLayoutPanel();
+            btn_Todos = new back_BurgerByte.Controls.BotaoArredondado();
+            btn_Lanches = new back_BurgerByte.Controls.BotaoArredondado();
+            btn_Acompanhamentos = new back_BurgerByte.Controls.BotaoArredondado();
+            btn_Bebidas = new back_BurgerByte.Controls.BotaoArredondado();
+            btn_Sobremesas = new back_BurgerByte.Controls.BotaoArredondado();
             lblSubtitulo = new Label();
             lblTitulo = new Label();
             pnl_Direita = new Panel();
@@ -51,6 +56,7 @@
             ((System.ComponentModel.ISupportInitialize)picIconForms).BeginInit();
             tlpPainelGeral.SuspendLayout();
             pnl_Esquerda.SuspendLayout();
+            flpFiltros.SuspendLayout();
             pnl_Direita.SuspendLayout();
             flwItemPedido.SuspendLayout();
             SuspendLayout();
@@ -139,10 +145,97 @@
             // flpFiltros
             // 
             flpFiltros.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            flpFiltros.Controls.Add(btn_Todos);
+            flpFiltros.Controls.Add(btn_Lanches);
+            flpFiltros.Controls.Add(btn_Acompanhamentos);
+            flpFiltros.Controls.Add(btn_Bebidas);
+            flpFiltros.Controls.Add(btn_Sobremesas);
             flpFiltros.Location = new Point(20, 78);
             flpFiltros.Name = "flpFiltros";
             flpFiltros.Size = new Size(682, 34);
             flpFiltros.TabIndex = 2;
+            // 
+            // btn_Todos
+            // 
+            btn_Todos.BackColor = Color.FromArgb(26, 34, 56);
+            btn_Todos.CorBorda = Color.FromArgb(227, 229, 236);
+            btn_Todos.EspessuraBorda = 1;
+            btn_Todos.FlatAppearance.BorderSize = 0;
+            btn_Todos.FlatStyle = FlatStyle.Flat;
+            btn_Todos.ForeColor = Color.White;
+            btn_Todos.Location = new Point(0, 0);
+            btn_Todos.Margin = new Padding(0, 0, 8, 0);
+            btn_Todos.Name = "btn_Todos";
+            btn_Todos.Raio = 15;
+            btn_Todos.Size = new Size(60, 30);
+            btn_Todos.TabIndex = 0;
+            btn_Todos.Text = "Todos";
+            btn_Todos.UseVisualStyleBackColor = false;
+            btn_Todos.Click += btn_Todos_Click;
+            // 
+            // btn_Lanches
+            // 
+            btn_Lanches.CorBorda = Color.FromArgb(227, 229, 236);
+            btn_Lanches.EspessuraBorda = 1;
+            btn_Lanches.FlatAppearance.BorderSize = 0;
+            btn_Lanches.FlatStyle = FlatStyle.Flat;
+            btn_Lanches.Location = new Point(68, 0);
+            btn_Lanches.Margin = new Padding(0, 0, 8, 0);
+            btn_Lanches.Name = "btn_Lanches";
+            btn_Lanches.Raio = 15;
+            btn_Lanches.Size = new Size(75, 30);
+            btn_Lanches.TabIndex = 1;
+            btn_Lanches.Text = "Lanches";
+            btn_Lanches.UseVisualStyleBackColor = true;
+            btn_Lanches.Click += btn_Lanches_Click;
+            // 
+            // btn_Acompanhamentos
+            // 
+            btn_Acompanhamentos.CorBorda = Color.FromArgb(227, 229, 236);
+            btn_Acompanhamentos.EspessuraBorda = 1;
+            btn_Acompanhamentos.FlatAppearance.BorderSize = 0;
+            btn_Acompanhamentos.FlatStyle = FlatStyle.Flat;
+            btn_Acompanhamentos.Location = new Point(151, 0);
+            btn_Acompanhamentos.Margin = new Padding(0, 0, 8, 0);
+            btn_Acompanhamentos.Name = "btn_Acompanhamentos";
+            btn_Acompanhamentos.Raio = 15;
+            btn_Acompanhamentos.Size = new Size(130, 30);
+            btn_Acompanhamentos.TabIndex = 2;
+            btn_Acompanhamentos.Text = "Acompanhamentos";
+            btn_Acompanhamentos.UseVisualStyleBackColor = true;
+            btn_Acompanhamentos.Click += btn_Acompanhamentos_Click;
+            // 
+            // btn_Bebidas
+            // 
+            btn_Bebidas.CorBorda = Color.FromArgb(227, 229, 236);
+            btn_Bebidas.EspessuraBorda = 1;
+            btn_Bebidas.FlatAppearance.BorderSize = 0;
+            btn_Bebidas.FlatStyle = FlatStyle.Flat;
+            btn_Bebidas.Location = new Point(289, 0);
+            btn_Bebidas.Margin = new Padding(0, 0, 8, 0);
+            btn_Bebidas.Name = "btn_Bebidas";
+            btn_Bebidas.Raio = 15;
+            btn_Bebidas.Size = new Size(60, 30);
+            btn_Bebidas.TabIndex = 3;
+            btn_Bebidas.Text = "Bebidas";
+            btn_Bebidas.UseVisualStyleBackColor = true;
+            btn_Bebidas.Click += btn_Bebidas_Click;
+            // 
+            // btn_Sobremesas
+            // 
+            btn_Sobremesas.CorBorda = Color.FromArgb(227, 229, 236);
+            btn_Sobremesas.EspessuraBorda = 1;
+            btn_Sobremesas.FlatAppearance.BorderSize = 0;
+            btn_Sobremesas.FlatStyle = FlatStyle.Flat;
+            btn_Sobremesas.Location = new Point(357, 0);
+            btn_Sobremesas.Margin = new Padding(0, 0, 8, 0);
+            btn_Sobremesas.Name = "btn_Sobremesas";
+            btn_Sobremesas.Raio = 15;
+            btn_Sobremesas.Size = new Size(90, 30);
+            btn_Sobremesas.TabIndex = 4;
+            btn_Sobremesas.Text = "Sobremesas";
+            btn_Sobremesas.UseVisualStyleBackColor = true;
+            btn_Sobremesas.Click += btn_Sobremesas_Click;
             // 
             // lblSubtitulo
             // 
@@ -299,6 +392,7 @@
             tlpPainelGeral.ResumeLayout(false);
             pnl_Esquerda.ResumeLayout(false);
             pnl_Esquerda.PerformLayout();
+            flpFiltros.ResumeLayout(false);
             pnl_Direita.ResumeLayout(false);
             pnl_Direita.PerformLayout();
             flwItemPedido.ResumeLayout(false);
@@ -318,11 +412,6 @@
         private Label lblSubtitulo;
         private FlowLayoutPanel flpFiltros;
         private FlowLayoutPanel flwProdutos;
-        private back_BurgerByte.Controls.BotaoArredondado btnTodos;
-        private back_BurgerByte.Controls.BotaoArredondado btnLanches;
-        private back_BurgerByte.Controls.BotaoArredondado btnAcompanhamentos;
-        private back_BurgerByte.Controls.BotaoArredondado btnBebidas;
-        private back_BurgerByte.Controls.BotaoArredondado btnSobremesas;
         private Label lblPedidoTitulo;
         private Label lblQtdItens;
         private FlowLayoutPanel flwItemPedido;
@@ -332,5 +421,10 @@
         private PictureBox picIconForms;
         private Label lblPedidoVazio;
         private back_BurgerByte.Controls.BotaoArredondado btnConfirmarPedido;
+        private back_BurgerByte.Controls.BotaoArredondado btn_Todos;
+        private back_BurgerByte.Controls.BotaoArredondado btn_Lanches;
+        private back_BurgerByte.Controls.BotaoArredondado btn_Acompanhamentos;
+        private back_BurgerByte.Controls.BotaoArredondado btn_Bebidas;
+        private back_BurgerByte.Controls.BotaoArredondado btn_Sobremesas;
     }
 }

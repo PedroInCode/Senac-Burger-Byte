@@ -156,7 +156,7 @@ public partial class frmBurgerByte : Form
     /// <param name="e"></param>
     private void btnConfirmarPedido_Click(object sender, EventArgs e)
     {
-        if(_pedido.Itens.Count > 0)
+        if (_pedido.Itens.Count > 0)
         {
             _pedido.DataHora = DateTime.Now;
 
@@ -179,5 +179,100 @@ public partial class frmBurgerByte : Form
                 MessageBox.Show($"Erro ao inserir venda no banco de dados.\n{ex.Message}", "Erro", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
+    }
+
+    private void btn_Lanches_Click(object sender, EventArgs e)
+    {
+        List<Produto> lanches = _listProdutos.Where(p => p.Categoria == "Lanches").ToList();
+
+        flwProdutos.Controls.Clear();
+
+        foreach (var p in lanches)
+        {
+            ctr_ProdutoCard card = new();
+            card.ProdutoAtual = p;
+            card.AoAdicionar += Card_AoAdicionar;
+            flwProdutos.Controls.Add(card);
+        }
+
+        AtualizarCoresDosBotoes(btn_Lanches);
+    }
+
+    private void btn_Acompanhamentos_Click(object sender, EventArgs e)
+    {
+        IEnumerable<Produto> acompanhamentos = _listProdutos.Where(p => p.Categoria == "Acompanhamentos").ToList();
+
+        flwProdutos.Controls.Clear();
+
+        foreach (var p in acompanhamentos)
+        {
+            ctr_ProdutoCard card = new();
+            card.ProdutoAtual = p;
+            card.AoAdicionar += Card_AoAdicionar;
+            flwProdutos.Controls.Add(card);
+        }
+
+        AtualizarCoresDosBotoes(btn_Acompanhamentos);
+    }
+
+    private void btn_Bebidas_Click(object sender, EventArgs e)
+    {
+        IEnumerable<Produto> bebidas = _listProdutos.Where(p => p.Categoria == "Bebidas").ToList();
+
+        flwProdutos.Controls.Clear();
+
+        foreach (var p in bebidas)
+        {
+            ctr_ProdutoCard card = new();
+            card.ProdutoAtual = p;
+            card.AoAdicionar += Card_AoAdicionar;
+            flwProdutos.Controls.Add(card);
+        }
+
+        AtualizarCoresDosBotoes(btn_Bebidas);
+    }
+
+    private void btn_Sobremesas_Click(object sender, EventArgs e)
+    {
+        IEnumerable<Produto> sobremesas = _listProdutos.Where(p => p.Categoria == "Sobremesas").ToList();
+
+        flwProdutos.Controls.Clear();
+
+        foreach (var p in sobremesas)
+        {
+            ctr_ProdutoCard card = new();
+            card.ProdutoAtual = p;
+            card.AoAdicionar += Card_AoAdicionar;
+            flwProdutos.Controls.Add(card);
+        }
+
+        AtualizarCoresDosBotoes(btn_Sobremesas);
+    }
+
+    private void btn_Todos_Click(object sender, EventArgs e)
+    {
+        CarregarDadosEMontarVisualizacao();
+        AtualizarCoresDosBotoes(btn_Todos);
+    }
+
+    private void AtualizarCoresDosBotoes(Button botaoClicado)
+    {
+        // Resetar a cor de todos os botões para a cor padrão
+        btn_Lanches.BackColor = Color.FromArgb(243, 244, 248);
+        btn_Acompanhamentos.BackColor = Color.FromArgb(243, 244, 248);
+        btn_Bebidas.BackColor = Color.FromArgb(243, 244, 248);
+        btn_Sobremesas.BackColor = Color.FromArgb(243, 244, 248);
+        btn_Todos.BackColor = Color.FromArgb(243, 244, 248);
+
+        // Resetar a cor do texto de todos os botões para a cor padrão
+        btn_Lanches.ForeColor = Color.FromArgb(26, 34, 56);
+        btn_Acompanhamentos.ForeColor = Color.FromArgb(26, 34, 56);
+        btn_Bebidas.ForeColor = Color.FromArgb(26, 34, 56);
+        btn_Sobremesas.ForeColor = Color.FromArgb(26, 34, 56);
+        btn_Todos.ForeColor = Color.FromArgb(26, 34, 56);
+
+        // Alterar a cor do botão clicado para indicar que está ativo
+        botaoClicado.BackColor = Color.FromArgb(26, 34, 56);
+        botaoClicado.ForeColor = Color.White;
     }
 }
