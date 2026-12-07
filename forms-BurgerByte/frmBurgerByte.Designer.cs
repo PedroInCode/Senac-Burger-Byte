@@ -199,6 +199,7 @@
             btnConfirmarPedido.TabIndex = 6;
             btnConfirmarPedido.Text = "ConfirmarPedido";
             btnConfirmarPedido.UseVisualStyleBackColor = false;
+            btnConfirmarPedido.Click += btnConfirmarPedido_Click;
             // 
             // lblTotal
             // 

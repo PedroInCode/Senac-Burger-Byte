@@ -37,7 +37,8 @@ INSERT INTO produtos (nome, descricao, categoria, preco, imagem) VALUES
 ('Onion Rings',       'Anéis de cebola empanados.',                  'Acompanhamentos',  14.50, 'img/CebolaFrita.png'),
 ('Nuggets (6 un.)',   'Seis nuggets de frango crocantes.',           'Acompanhamentos',  13.90, 'img/Nuggets.png'),
 ('Refrigerante Lata', 'Lata 350 ml.',                                'Bebidas',           6.00, 'img/RefrigeranteLata.png'),
-('Suco Natural',      'Suco de fruta natural, 300 ml.',              'Bebidas',           8.50, NULL),
+('Suco Natural',      'Suco de fruta natural, 300 ml.',              'Bebidas',           8.50, 'img/SucoNatural.png'),
 ('Milkshake',         'Cremoso, copo de 400 ml.',                    'Bebidas',          15.00, 'img/milkshake.png'),
 ('Sorvete',           'Casquinha de sorvete cremoso.',               'Sobremesas',        9.00, 'img/casquinha.png'),
 ('Torta de Maca',     'Torta quente de maçã com canela.',            'Sobremesas',       10.50, 'img/tortaMaca.png');
+

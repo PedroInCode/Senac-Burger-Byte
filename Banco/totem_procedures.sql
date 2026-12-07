@@ -15,26 +15,26 @@ BEGIN
 END$$
 
 CREATE PROCEDURE sp_inserir_venda(
-    IN  p_total    DECIMAL(10,2),
-    OUT p_venda_id INT
+    IN p_total DECIMAL(10,2)
 )
 BEGIN
     INSERT INTO vendas (data_hora, total)
     VALUES (NOW(), p_total);
 
-    SET p_venda_id = LAST_INSERT_ID();
+    SELECT LAST_INSERT_ID();
 END$$
 
 CREATE PROCEDURE sp_inserir_item_venda(
-    IN p_venda_id   INT,
-    IN p_produto_id INT,
-    IN p_quantidade INT
+    IN p_venda_id       INT,
+    IN p_produto_id     INT,
+    IN p_quantidade     INT,
+    IN p_preco_unitario DECIMAL(10,2)
 )
 BEGIN
     INSERT INTO itens_venda (venda_id, produto_id, quantidade, preco_unitario)
-    SELECT p_venda_id, id, p_quantidade, preco
-    FROM produtos
-    WHERE id = p_produto_id;
+    VALUES (p_venda_id, p_produto_id, p_quantidade, p_preco_unitario);
+
+    SELECT LAST_INSERT_ID();
 END$$
 
 DELIMITER ;
