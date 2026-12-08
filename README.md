@@ -1,4 +1,4 @@
-# 🍔 BurgerByte
+# 🍔 BurgerPoint
 
 Um totem de autoatendimento de lanchonete feito em **C# com Windows Forms**. O cliente escolhe os produtos, monta o pedido na tela e confirma, e a venda fica registrada no banco de dados.
 
