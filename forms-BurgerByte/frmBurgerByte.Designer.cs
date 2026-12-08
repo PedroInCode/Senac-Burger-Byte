@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmBurgerByte));
             pnl_Topo = new Panel();
             picIconForms = new PictureBox();
             lbl_Subtitulo = new Label();
@@ -382,9 +383,10 @@
             Controls.Add(tlpPainelGeral);
             Controls.Add(pnl_Topo);
             FormBorderStyle = FormBorderStyle.FixedSingle;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmBurgerByte";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "frmBurgerByte";
+            Text = "Burger Point";
             Load += frmBurgerByte_Load;
             pnl_Topo.ResumeLayout(false);
             pnl_Topo.PerformLayout();
