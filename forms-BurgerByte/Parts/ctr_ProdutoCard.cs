@@ -60,7 +60,7 @@ public partial class ctr_ProdutoCard : UserControl
 
         if (!string.IsNullOrWhiteSpace(ProdutoAtual.Imagem))
         {
-            this.picProduto.Image = Image.FromFile(ProdutoAtual.Imagem);
+            this.picProduto.Image = System.Drawing.Image.FromFile(ProdutoAtual.Imagem);
         }
     }
 
